@@ -1,0 +1,3 @@
+Model,OOF RMSE
+Baseline CatBoost,85.15337279977868
+Price Anchor Model,84.45709606837468

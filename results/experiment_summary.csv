@@ -1,0 +1,8 @@
+Experiment,Reference RMSE,Result RMSE,Possible Explanation,Improvement,Outcome
+Cross-Validated Ensemble,78.2717,77.83887,Improved model diversity and validation,0.4328299999999956,Improved
+Neural Tree Hybrid,77.83887,78.0986,Insufficient complementary predictive information,-0.2597300000000047,Worsened
+Comparable Specialist,77.83887,77.6127,Targeted comparable-listing corrections,0.2261699999999962,Improved
+Confidence Matching,77.6127,77.50024,More selective similarity-based adjustments,0.11245999999999867,Improved
+Price Anchor Residual,77.50024,77.12823,Structural price anchoring and residual modeling,0.37201000000000306,Improved
+Hurdle Tail Refinement,77.12823,77.50599,Potential overcorrection of high-priced listings,-0.377759999999995,Worsened
+Series Anchor,77.12823,77.20505,Potential redundancy with existing price anchors,-0.07681999999999789,Worsened
