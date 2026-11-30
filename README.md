@@ -80,6 +80,29 @@ The Kaggle competition uses approximately 50% of the test dataset for the public
 | Hurdle Tail Refinement | 77.50599 |
 | Series Anchor Model | 77.20505 |
 
+## Model Optimization and Visualization
+
+### Kaggle Performance Across Iterations
+
+![Kaggle Optimization History](figures/kaggle_optimization_history.png)
+
+### Model Performance Comparison
+
+![Model Comparison](figures/overall_model_comparison.png)
+
+### Residual Distribution
+
+![Residual Distribution](figures/residual_distribution.png)
+
+### Error Concentration Analysis
+
+![Error Concentration](figures/error_concentration.png)
+
+### Successful and Unsuccessful Experiments
+
+![Experiment Improvement](figures/experiment_improvement.png)
+
+
 **Best Public Leaderboard RMSE: 77.12823**
 
 The similarity-based price anchoring and residual modeling approach achieved the best public leaderboard performance among the evaluated submissions.
@@ -104,6 +127,38 @@ These findings highlight the importance of error analysis, reliable validation s
 - LightGBM
 - SciPy
 - Jupyter Notebook
+
+## Installation and Usage
+
+Install the required Python packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+Authorized users should place the original competition datasets in the `data/` directory.
+
+Run the Jupyter notebooks in the following order:
+
+| Notebook | Description |
+|---|---|
+| `01_EDA.ipynb` | Exploratory data analysis |
+| `02_Feature_Engineering.ipynb` | Data preprocessing and feature construction |
+| `03_Baseline_Models.ipynb` | Baseline regression models |
+| `04_Ensemble_Learning.ipynb` | Cross-validation and ensemble learning |
+| `05_Price_Anchor_Model.ipynb` | Similarity-based price anchoring |
+| `06_Error_Analysis.ipynb` | Model evaluation and error analysis |
+
+Experimental summaries and visualizations are stored in the `results/` and `figures/` directories, respectively.
+
+## Reproducibility
+
+The notebooks represent reconstructed implementations of the methodologies explored during the competition. Their experimental results are distinct from the historical Kaggle leaderboard scores.
+
+The exact historical pipeline that achieved a public leaderboard RMSE of 77.12823 has not been fully reproduced.
+
+Access to the original competition dataset is required to run the complete experiments.
+
 
 ## 8. Future Improvements
 
